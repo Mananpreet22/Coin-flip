@@ -74,7 +74,7 @@ The result is then displayed on the screen.
 
 ## 📸 Preview
 
-Add a screenshot or GIF of your application here.
+
 
 ## 👨‍💻 Author
 
