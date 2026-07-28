@@ -74,6 +74,7 @@ The result is then displayed on the screen.
 
 ## 📸 Preview
 
+<img width="1065" height="671" alt="image" src="https://github.com/user-attachments/assets/0b36bbe9-b55e-46b4-8298-5630f0d99283" />
 
 
 ## 👨‍💻 Author
